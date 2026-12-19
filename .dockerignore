@@ -1,0 +1,10 @@
+.git
+.claude
+exobrain
+.env
+.env.*
+Dockerfile
+docker-compose.yml
+*.md
+docker-compose.override.yml
+.github

@@ -1,0 +1,9 @@
+# LOCAL ONLY. `docker compose` merges this file automatically, so `docker compose up --build`
+# builds the image from the working tree. It is never copied to the VPS: production pulls the
+# image built by CI from GHCR (see .github/workflows/deploy.yml).
+services:
+  web:
+    build:
+      context: .
+      args:
+        NGINX_VERSION: ${NGINX_VERSION:-1.27-alpine}

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — GM Tech Partner</title>
+  <meta name="description" content="How GM Tech Partner delivered data platforms, AI solutions and full-stack products: the challenge and the outcome of each project.">
+  <meta name="theme-color" content="#F7F7F5">
+  <link rel="icon" href="data:,"> <!-- TODO: replace with real favicon -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== Header (shared with index.html) ===================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="index.html" aria-label="GM Tech Partner — home">
+        <span class="wordmark-mark" aria-hidden="true">GM</span>
+        <span class="wordmark-text">Tech Partner</span>
+      </a>
+
+      <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html#expertise">Expertise</a></li>
+          <li><a class="nav-link" href="index.html#network">Network</a></li>
+          <li><a class="nav-link is-active" href="projects.html" aria-current="page">Projects</a></li>
+          <li><a class="nav-link" href="index.html#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="index.html#contact">Start a project</a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== Page hero ===================== -->
+    <section class="page-hero" id="top" aria-labelledby="page-title">
+      <div class="container" data-stagger>
+        <p class="eyebrow reveal"><span class="eyebrow-index">Projects</span> — Success stories</p>
+        <h1 class="page-title reveal" id="page-title">The top stories behind the work we ship.</h1>
+        <p class="page-lead reveal">What each client was up against, how we approached it and what changed once it ran in production.</p>
+      </div>
+    </section>
+
+    <!-- ===================== Stories ===================== -->
+    <section class="section section-stories" id="stories" aria-label="Success stories">
+      <div class="container">
+        <div class="filter-bar reveal" role="group" aria-label="Filter success stories by discipline">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All <span class="filter-count" data-count="all"></span></button>
+          <button class="filter-btn" type="button" data-filter="data" aria-pressed="false">Data <span class="filter-count" data-count="data"></span></button>
+          <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI <span class="filter-count" data-count="ai"></span></button>
+          <button class="filter-btn" type="button" data-filter="fullstack" aria-pressed="false">Full-stack <span class="filter-count" data-count="fullstack"></span></button>
+        </div>
+        <p class="visually-hidden" id="work-status" aria-live="polite" data-singular="story" data-plural="stories"></p>
+
+        <!-- TODO: replace with real, client-approved stories (each story keeps a stable id for deep links) -->
+        <ul class="story-list" id="story-list">
+          <li class="work-item story-item" id="story-audience-analytics" data-category="data">
+            <article class="card story reveal" aria-labelledby="story-audience-analytics-title">
+              <div class="work-meta">
+                <span class="work-cat">Data</span>
+                <span class="work-year">2025</span>
+              </div>
+              <h2 class="story-title" id="story-audience-analytics-title">Real-time audience analytics platform</h2>
+              <p class="story-client">Media · European media group</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>Editorial and advertising teams worked from nightly batch reports. By the time the numbers arrived the news cycle had moved on, and three teams kept three slightly different versions of the same metrics.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>Dashboards now refresh in under 30 seconds and every team reads from the same definitions. The nightly batch jobs were retired.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">Kafka</li><li class="tag">Spark</li><li class="tag">BigQuery</li><li class="tag">Terraform</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-contract-review" data-category="ai">
+            <article class="card story reveal" aria-labelledby="story-contract-review-title">
+              <div class="work-meta">
+                <span class="work-cat">AI</span>
+                <span class="work-year">2025</span>
+              </div>
+              <h2 class="story-title" id="story-contract-review-title">Contract review assistant</h2>
+              <p class="story-client">Legal · Legal services firm</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>Associates spent hours on first-pass contract review, digging through an archive of around 80k documents with keyword search to find precedent clauses.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>First-pass review time dropped by 60%. Because every answer carries its sources, reviewers verify the output instead of taking it on trust.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">LLM</li><li class="tag">RAG</li><li class="tag">Python</li><li class="tag">Vector search</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-self-service-portal" data-category="fullstack">
+            <article class="card story reveal" aria-labelledby="story-self-service-portal-title">
+              <div class="work-meta">
+                <span class="work-cat">Full-stack</span>
+                <span class="work-year">2024</span>
+              </div>
+              <h2 class="story-title" id="story-self-service-portal-title">Customer self-service portal</h2>
+              <p class="story-client">Financial services · Fintech scale-up</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>Customers had to contact support for routine tasks such as statements, card limits and address changes. The ticket queue was growing faster than the support team.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>The portal serves 200k users, and support tickets fell by 35% in the first quarter after launch.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">React</li><li class="tag">Node.js</li><li class="tag">AWS</li><li class="tag">TypeScript</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-demand-forecasting" data-category="ai">
+            <article class="card story reveal" aria-labelledby="story-demand-forecasting-title">
+              <div class="work-meta">
+                <span class="work-cat">AI</span>
+                <span class="work-year">2024</span>
+              </div>
+              <h2 class="story-title" id="story-demand-forecasting-title">Demand forecasting engine</h2>
+              <p class="story-client">Retail · Retail chain</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>Replenishment ran on spreadsheets and last year&#x27;s sales. Fast-moving products ran out while slow ones piled up in the back room.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>Stock-outs fell by 18% across the pilot region, and the same pipeline is ready to extend to further regions.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">ML</li><li class="tag">Time series</li><li class="tag">MLOps</li><li class="tag">Python</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-fleet-data-lake" data-category="data">
+            <article class="card story reveal" aria-labelledby="story-fleet-data-lake-title">
+              <div class="work-meta">
+                <span class="work-cat">Data</span>
+                <span class="work-year">2023</span>
+              </div>
+              <h2 class="story-title" id="story-fleet-data-lake-title">Fleet telemetry data lake</h2>
+              <p class="story-client">Logistics · Logistics operator</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>Vehicle telemetry, ERP and route-planning data lived in separate systems. Every cross-cutting report meant manual exports and an expensive legacy BI stack.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>IoT, ERP and route data now sit in one place, and reporting costs are down 40%.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">dbt</li><li class="tag">Databricks</li><li class="tag">Airflow</li><li class="tag">Delta Lake</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-research-data-app" data-category="fullstack">
+            <article class="card story reveal" aria-labelledby="story-research-data-app-title">
+              <div class="work-meta">
+                <span class="work-cat">Full-stack</span>
+                <span class="work-year">2023</span>
+              </div>
+              <h2 class="story-title" id="story-research-data-app-title">Research data management app</h2>
+              <p class="story-client">Higher education · University research lab</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>Datasets were spread across personal drives and shared folders. Versions drifted, and reproducing a published result could take days.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>The platform was adopted by 6 research groups, and every dataset now has a version history that can be referenced internally.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">TypeScript</li><li class="tag">PostgreSQL</li><li class="tag">Docker</li></ul>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== Closing CTA ===================== -->
+    <section class="section section-dark" id="contact" aria-labelledby="cta-title">
+      <div class="container contact-inner">
+        <div class="reveal">
+          <p class="eyebrow eyebrow-dark"><span class="eyebrow-index">Next</span> — Your project</p>
+          <h2 class="section-title contact-title" id="cta-title">Have a similar challenge?</h2>
+          <p class="section-lead contact-lead">Tell us where you are and where you want to be. We reply within two working days.</p>
+        </div>
+        <div class="contact-actions reveal">
+          <a class="btn btn-light" href="index.html#contact">Start a conversation
+            <svg class="btn-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="wordmark wordmark-dark" href="#top" aria-label="GM Tech Partner — back to top">
+        <span class="wordmark-mark" aria-hidden="true">GM</span>
+        <span class="wordmark-text">Tech Partner</span>
+      </a>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="index.html#expertise">Expertise</a></li>
+          <li><a href="index.html#network">Network</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <!-- TODO: replace with real profile URL -->
+          <li><a href="#" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </nav>
+      <p class="footer-legal">© <span id="year">2026</span> GM Tech Partner. <!-- TODO: replace with VAT / registration number --></p>
+    </div>
+  </footer>
+</body>
+</html>

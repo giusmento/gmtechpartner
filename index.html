@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GM Tech Partner — Data, AI &amp; Full-stack engineering</title>
+  <meta name="description" content="GM Tech Partner is a small engineering studio building data pipelines, AI solutions and full-stack products that run in production.">
+  <meta name="theme-color" content="#F7F7F5">
+  <link rel="icon" href="data:,"> <!-- TODO: replace with real favicon -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== 0. Header ===================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#top" aria-label="GM Tech Partner — back to top">
+        <span class="wordmark-mark" aria-hidden="true">GM</span>
+        <span class="wordmark-text">Tech Partner</span>
+      </a>
+
+      <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#expertise">Expertise</a></li>
+          <li><a class="nav-link" href="#network">Network</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="#contact">Start a project</a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== 1. Hero ===================== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-fade" aria-hidden="true"></div>
+
+      <div class="container hero-inner" data-stagger>
+        <p class="eyebrow reveal">Data · AI · Full-stack</p>
+        <h1 class="hero-title reveal" id="hero-title">
+          We turn raw data into <span class="accent-text">systems that think</span> and products people use.
+        </h1>
+        <p class="hero-sub reveal">
+          GM Tech Partner is a small engineering studio.<br>
+          We design, we build, we win.<br>
+          Shipping from Italy to the world.
+        </p>
+        <div class="hero-ctas reveal">
+          <a class="btn btn-primary" href="#contact">Start a project
+            <svg class="btn-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="projects.html">See our projects</a>
+        </div>
+
+        <!-- TODO: replace with real figures -->
+        <dl class="hero-stats reveal">
+          <div class="stat"><dt>Projects delivered</dt><dd>40+</dd></div>
+          <div class="stat"><dt>Years in practice</dt><dd>8</dd></div>
+          <div class="stat"><dt>Records processed / day</dt><dd>1.2B</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===================== 2. Approach ===================== -->
+    <section class="section" id="expertise" aria-labelledby="expertise-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-index">01</span> — Expertise</p>
+          <h2 class="section-title" id="expertise-title">Four disciplines, one team.</h2>
+          <p class="section-lead">We cover the full path from data to decision to product to everyday operations, so nothing gets lost between vendors.</p>
+        </header>
+
+        <div class="service-grid" data-stagger>
+          <article class="card service-card reveal">
+            <div class="service-head">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><ellipse cx="16" cy="8" rx="10" ry="4"/><path d="M6 8v8c0 2.2 4.5 4 10 4s10-1.8 10-4V8"/><path d="M6 16v8c0 2.2 4.5 4 10 4s10-1.8 10-4v-8"/></svg>
+              </div>
+              <h3 class="card-title">Data processing</h3>
+            </div>
+            <p class="card-text">Reliable pipelines, clean models and analytics platforms that teams actually trust.</p>
+            <ul class="tag-list">
+              <li class="tag">ETL / ELT</li>
+              <li class="tag">Streaming</li>
+              <li class="tag">Warehousing</li>
+              <li class="tag">BI</li>
+            </ul>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-head">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><circle cx="8" cy="8" r="3"/><circle cx="24" cy="8" r="3"/><circle cx="16" cy="24" r="3"/><circle cx="16" cy="14" r="2"/><path d="M10.5 9.5l4 3M21.5 9.5l-4 3M16 16v5"/></svg>
+              </div>
+              <h3 class="card-title">AI solutions</h3>
+            </div>
+            <p class="card-text">LLM applications, ML models and automation designed around a measurable business outcome.</p>
+            <ul class="tag-list">
+              <li class="tag">LLM apps</li>
+              <li class="tag">RAG</li>
+              <li class="tag">Forecasting</li>
+              <li class="tag">MLOps</li>
+            </ul>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-head">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="18" rx="2"/><path d="M4 11h24M12 17l-3 2.5 3 2.5M20 17l3 2.5-3 2.5"/></svg>
+              </div>
+              <h3 class="card-title">Full-stack development</h3>
+            </div>
+            <p class="card-text">Web apps, APIs and cloud infrastructure — built to scale and easy to hand over.</p>
+            <ul class="tag-list">
+              <li class="tag">Web apps</li>
+              <li class="tag">APIs</li>
+              <li class="tag">Cloud</li>
+              <li class="tag">DevOps</li>
+            </ul>
+          </article>
+          <article class="card service-card reveal">
+            <div class="service-head">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M26 16a10 10 0 0 1-17.3 6.8"/><path d="M6 16A10 10 0 0 1 23.3 9.2"/><path d="M23.5 4.5v5h-5"/><path d="M8.5 27.5v-5h5"/><path d="M17 10.5l-3.5 6h5l-3.5 6"/></svg>
+              </div>
+              <h3 class="card-title">Business automation</h3>
+            </div>
+            <p class="card-text">Approvals, documents and back-office workflows that run themselves, so people focus on the work that matters.</p>
+            <ul class="tag-list">
+              <li class="tag">Workflows</li>
+              <li class="tag">Integrations</li>
+              <li class="tag">AI agents</li>
+              <li class="tag">RPA</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="process reveal">
+          <h3 class="process-title">How we work</h3>
+          <ol class="process-steps" data-stagger>
+            <li class="process-step reveal">
+              <span class="step-num">01</span>
+              <h4 class="step-title">Discover</h4>
+              <p class="step-text">We map your data, constraints and goals in a short, focused workshop.</p>
+            </li>
+            <li class="process-step reveal">
+              <span class="step-num">02</span>
+              <h4 class="step-title">Prototype</h4>
+              <p class="step-text">A working slice in weeks, not months, to validate the approach early.</p>
+            </li>
+            <li class="process-step reveal">
+              <span class="step-num">03</span>
+              <h4 class="step-title">Build</h4>
+              <p class="step-text">Iterative delivery with tests, monitoring and documentation built in.</p>
+            </li>
+            <li class="process-step reveal">
+              <span class="step-num">04</span>
+              <h4 class="step-title">Run &amp; hand over</h4>
+              <p class="step-text">We operate it with you, then transfer ownership to your team.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. Network ===================== -->
+    <section class="section section-alt" id="network" aria-labelledby="network-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-index">02</span> — Network</p>
+          <h2 class="section-title" id="network-title">A core team, a trusted network.</h2>
+          <p class="section-lead">Senior people who have worked together for years, plus specialists we bring in when a project needs them.</p>
+        </header>
+
+        <h3 class="subhead reveal">People</h3>
+        <!-- TODO: replace with real team members and associates (names, final titles, expertise) -->
+        <ul class="team-list" aria-label="Team" data-stagger>
+          <li class="member-card member-architect reveal" aria-labelledby="member-architect-title">
+            <div class="member-figure">
+              <svg class="char" viewBox="0 0 160 160" role="img" aria-label="Character illustration: The Architect, in a dark blazer with a compass lapel pin">
+                <circle class="f-sig-soft" cx="80" cy="86" r="58"/>
+                <g class="char-body">
+                  
+                  <path class="f-skin-shade" d="M69 92h22v26c0 7-22 7-22 0z"/>
+                  <path class="f-shirt" d="M18 160c0-29 22-44 62-44s62 15 62 44v12H18z"/>
+                  <path class="f-white" d="M68 117l12 24 12-24z"/>
+                  <path class="f-lapel" d="M66 116.5l14 25-9 6-15-22z"/>
+                  <path class="f-lapel" d="M94 116.5l-14 25 9 6 15-22z"/>
+                  <g class="prop prop-compass"><circle class="f-sig" cx="110" cy="134" r="7"/><circle class="f-white" cx="110" cy="134" r="4.6"/><path class="f-ink prop-needle" d="M110 129.6l1.8 4.4-1.8 4.4-1.8-4.4z"/></g>
+                  <circle class="f-skin-shade" cx="54" cy="78" r="6"/>
+                  <circle class="f-skin-shade" cx="106" cy="78" r="6"/>
+                  <rect class="f-skin" x="55" y="44" width="50" height="60" rx="25"/>
+                  <g class="char-eyes"><circle class="f-ink" cx="71" cy="78" r="2.6"/><circle class="f-ink" cx="89" cy="78" r="2.6"/></g>
+                  <path class="s-ink" d="M75 91q5 3.5 10 0"/>
+                  <path class="f-hair" d="M54 72c-2-20 9-32 26-32s28 12 26 32c-2-7-5-11-8-13-10 1-20-1-27-6-4 5-10 9-15 11z"/>
+                  
+                </g>
+              </svg>
+            </div>
+            <div class="member-body">
+              <!-- TODO: replace with real name -->
+              <h4 class="member-name" id="member-architect-title">The Architect</h4>
+              <p class="member-role">Founder &amp; Principal <span class="person-badge">Core</span></p>
+              <p class="member-bio">Sees the whole system before the first line of code is written.</p>
+              <p class="member-skills"><span class="visually-hidden">Expertise: </span>Solution architecture · Data strategy · Cloud · Delivery</p>
+              <!-- TODO: replace # with real profile links -->
+              <ul class="member-socials" aria-label="Links"><li><a class="member-social" href="#" aria-label="LinkedIn — The Architect"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.6h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.76v5.59h-4v-4.96c0-1.18-.02-2.7-1.7-2.7-1.7 0-1.96 1.28-1.96 2.61v5.05H10z"/></svg></a></li><li><a class="member-social" href="#" aria-label="GitHub — The Architect"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a></li><li><a class="member-social" href="#" aria-label="Email — The Architect"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3.5 6h17v12h-17z M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></a></li></ul>
+            </div>
+          </li>
+          <li class="member-card member-ml reveal" aria-labelledby="member-ml-title">
+            <div class="member-figure">
+              <svg class="char" viewBox="0 0 160 160" role="img" aria-label="Character illustration: The Model Whisperer, wearing headphones and a neural-network badge">
+                <circle class="f-sig-soft" cx="80" cy="86" r="58"/>
+                <g class="char-body">
+                  <circle class="f-hair" cx="80" cy="40" r="9"/>
+                  <path class="f-skin-shade" d="M69 92h22v26c0 7-22 7-22 0z"/>
+                  <path class="f-shirt" d="M18 160c0-29 22-44 62-44s62 15 62 44v12H18z"/>
+                  <path class="f-skin-shade" d="M68 116.5c3 6 21 6 24 0z"/>
+                  <g class="prop prop-nodes"><circle class="f-white" cx="104" cy="138" r="11"/>
+                  <path class="s-ink-thin" d="M98 134l8 -2M98 134l7 9M106 132l-1 11M106 132l4 6M105 143l5-5"/>
+                  <circle class="f-sig node" cx="98" cy="134" r="2.4"/><circle class="f-sig node" cx="106" cy="132" r="2.4"/><circle class="f-ink node" cx="105" cy="143" r="2.4"/><circle class="f-sig node" cx="110" cy="138" r="2.4"/></g>
+                  <circle class="f-skin-shade" cx="54" cy="78" r="6"/>
+                  <circle class="f-skin-shade" cx="106" cy="78" r="6"/>
+                  <rect class="f-skin" x="55" y="44" width="50" height="60" rx="25"/>
+                  <g class="char-eyes"><circle class="f-ink" cx="71" cy="78" r="2.6"/><circle class="f-ink" cx="89" cy="78" r="2.6"/></g>
+                  <path class="s-ink" d="M75 91q5 3.5 10 0"/>
+                  <path class="f-hair" d="M55 68c0-16 11-26 25-26s25 10 25 26c-6-6-14-10-25-10s-19 4-25 10z"/>
+                  <path class="s-phones" d="M50 78c0-26 13-40 30-40s30 14 30 40"/><rect class="f-ink" x="45" y="68" width="11" height="22" rx="5.5"/><rect class="f-ink" x="104" y="68" width="11" height="22" rx="5.5"/><rect class="f-sig" x="45" y="75" width="3" height="8" rx="1.5"/><rect class="f-sig" x="112" y="75" width="3" height="8" rx="1.5"/>
+                </g>
+              </svg>
+            </div>
+            <div class="member-body">
+              <!-- TODO: replace with real name -->
+              <h4 class="member-name" id="member-ml-title">The Model Whisperer</h4>
+              <p class="member-role">Lead ML Engineer <span class="person-badge">Core</span></p>
+              <p class="member-bio">Turns language models into features people can rely on.</p>
+              <p class="member-skills"><span class="visually-hidden">Expertise: </span>LLMs · NLP · RAG · Model serving</p>
+              <!-- TODO: replace # with real profile links -->
+              <ul class="member-socials" aria-label="Links"><li><a class="member-social" href="#" aria-label="LinkedIn — The Model Whisperer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.6h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.76v5.59h-4v-4.96c0-1.18-.02-2.7-1.7-2.7-1.7 0-1.96 1.28-1.96 2.61v5.05H10z"/></svg></a></li><li><a class="member-social" href="#" aria-label="GitHub — The Model Whisperer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a></li><li><a class="member-social" href="#" aria-label="Email — The Model Whisperer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3.5 6h17v12h-17z M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></a></li></ul>
+            </div>
+          </li>
+          <li class="member-card member-data reveal" aria-labelledby="member-data-title">
+            <div class="member-figure">
+              <svg class="char" viewBox="0 0 160 160" role="img" aria-label="Character illustration: The Pipeline Keeper, in a turtleneck with a database pin">
+                <circle class="f-sig-soft" cx="80" cy="86" r="58"/>
+                <g class="char-body">
+                  
+                  <path class="f-skin-shade" d="M69 92h22v26c0 7-22 7-22 0z"/>
+                  <path class="f-shirt" d="M18 160c0-29 22-44 62-44s62 15 62 44v12H18z"/>
+                  <rect class="f-sig-deep" x="64" y="103" width="32" height="20" rx="9"/><path class="s-roll" d="M67 112h26"/>
+                  <g class="prop prop-db"><path class="f-white s-ink-thin" d="M51 131v11c0 1.6 3.1 2.9 7 2.9s7-1.3 7-2.9v-11"/><ellipse class="f-white s-ink-thin" cx="58" cy="131" rx="7" ry="2.9"/><path class="s-ink-thin" d="M51 136.5c0 1.6 3.1 2.9 7 2.9s7-1.3 7-2.9"/><circle class="f-sig db-light" cx="58" cy="142.2" r="1.3"/></g>
+                  <circle class="f-skin-shade" cx="54" cy="78" r="6"/>
+                  <circle class="f-skin-shade" cx="106" cy="78" r="6"/>
+                  <rect class="f-skin" x="55" y="44" width="50" height="60" rx="25"/>
+                  <g class="char-eyes"><circle class="f-ink" cx="71" cy="78" r="2.6"/><circle class="f-ink" cx="89" cy="78" r="2.6"/></g>
+                  
+                  <path class="f-hair" d="M55 67c0-15 10-24 25-24s25 9 25 24c-6-5-15-8-25-8s-19 3-25 8z"/><path class="f-hair" d="M55 64h6v24h-6zM99 64h6v24h-6z"/><path class="f-hair" d="M55.5 83c1 13 11 21 24.5 21s23.5-8 24.5-21c-3 3-6 5-10 5-4 0-8-3-14.5-3s-10.5 3-14.5 3c-4 0-7-2-10-5z"/>
+                  <path class="f-skin" d="M74 90c2 3 10 3 12 0z"/>
+                </g>
+              </svg>
+            </div>
+            <div class="member-body">
+              <!-- TODO: replace with real name -->
+              <h4 class="member-name" id="member-data-title">The Pipeline Keeper</h4>
+              <p class="member-role">Senior Data Engineer <span class="person-badge">Core</span></p>
+              <p class="member-bio">Keeps data flowing clean, on schedule and easy to trust.</p>
+              <p class="member-skills"><span class="visually-hidden">Expertise: </span>Spark · Streaming · dbt · Warehousing</p>
+              <!-- TODO: replace # with real profile links -->
+              <ul class="member-socials" aria-label="Links"><li><a class="member-social" href="#" aria-label="LinkedIn — The Pipeline Keeper"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.6h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.76v5.59h-4v-4.96c0-1.18-.02-2.7-1.7-2.7-1.7 0-1.96 1.28-1.96 2.61v5.05H10z"/></svg></a></li><li><a class="member-social" href="#" aria-label="GitHub — The Pipeline Keeper"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a></li><li><a class="member-social" href="#" aria-label="Email — The Pipeline Keeper"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3.5 6h17v12h-17z M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></a></li></ul>
+            </div>
+          </li>
+          <li class="member-card member-fullstack reveal" aria-labelledby="member-fullstack-title">
+            <div class="member-figure">
+              <svg class="char" viewBox="0 0 160 160" role="img" aria-label="Character illustration: The Builder, in a t-shirt with a code-bracket motif">
+                <circle class="f-sig-soft" cx="80" cy="86" r="58"/>
+                <g class="char-body">
+                  
+                  <path class="f-skin-shade" d="M69 92h22v26c0 7-22 7-22 0z"/>
+                  <path class="f-shirt" d="M18 160c0-29 22-44 62-44s62 15 62 44v12H18z"/>
+                  <path class="f-skin-shade" d="M68 116.5c3 6 21 6 24 0z"/>
+                  <g class="prop prop-code"><path class="s-sig bracket-l" d="M73 133l-6 6 6 6"/><path class="s-sig" d="M83 131.5l-6 15"/><path class="s-sig bracket-r" d="M87 133l6 6-6 6"/></g>
+                  <circle class="f-skin-shade" cx="54" cy="78" r="6"/>
+                  <circle class="f-skin-shade" cx="106" cy="78" r="6"/>
+                  <rect class="f-skin" x="55" y="44" width="50" height="60" rx="25"/>
+                  <g class="char-eyes"><circle class="f-ink" cx="71" cy="78" r="2.6"/><circle class="f-ink" cx="89" cy="78" r="2.6"/></g>
+                  <path class="s-ink" d="M75 91q5 3.5 10 0"/>
+                  <g class="f-hair"><circle cx="60" cy="58" r="8"/><circle cx="68" cy="48" r="9"/><circle cx="80" cy="44" r="10"/><circle cx="92" cy="48" r="9"/><circle cx="100" cy="58" r="8"/><circle cx="57" cy="67" r="5.5"/><circle cx="103" cy="67" r="5.5"/></g>
+                  
+                </g>
+              </svg>
+            </div>
+            <div class="member-body">
+              <!-- TODO: replace with real name -->
+              <h4 class="member-name" id="member-fullstack-title">The Builder</h4>
+              <p class="member-role">Full-stack Engineer <span class="person-badge person-badge-muted">Associate</span></p>
+              <p class="member-bio">Takes an idea from database schema to a deployed interface.</p>
+              <p class="member-skills"><span class="visually-hidden">Expertise: </span>TypeScript · React · Node.js · AWS</p>
+              <!-- TODO: replace # with real profile links -->
+              <ul class="member-socials" aria-label="Links"><li><a class="member-social" href="#" aria-label="LinkedIn — The Builder"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.6h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.76v5.59h-4v-4.96c0-1.18-.02-2.7-1.7-2.7-1.7 0-1.96 1.28-1.96 2.61v5.05H10z"/></svg></a></li><li><a class="member-social" href="#" aria-label="GitHub — The Builder"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a></li><li><a class="member-social" href="#" aria-label="Email — The Builder"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3.5 6h17v12h-17z M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></a></li></ul>
+            </div>
+          </li>
+          <li class="member-card member-design reveal" aria-labelledby="member-design-title">
+            <div class="member-figure">
+              <svg class="char" viewBox="0 0 160 160" role="img" aria-label="Character illustration: The Interface Crafter, with glasses and a sketch pad">
+                <circle class="f-sig-soft" cx="80" cy="86" r="58"/>
+                <g class="char-body">
+                  <rect class="f-hair" x="49" y="42" width="62" height="78" rx="28"/>
+                  <path class="f-skin-shade" d="M69 92h22v26c0 7-22 7-22 0z"/>
+                  <path class="f-shirt" d="M18 160c0-29 22-44 62-44s62 15 62 44v12H18z"/>
+                  <path class="f-skin-shade" d="M68 116.5c3 6 21 6 24 0z"/>
+                  <g class="prop prop-pad"><rect class="f-white s-ink-thin" x="104" y="128" width="32" height="40" rx="3" transform="rotate(-8 120 146)"/><path class="s-sig" d="M110 144c4-5 7 4 11-1s6 3 9-1" transform="rotate(-8 120 146)"/><path class="s-grey" d="M110 136h14M110 153h16" transform="rotate(-8 120 146)"/></g>
+                  <circle class="f-skin-shade" cx="54" cy="78" r="6"/>
+                  <circle class="f-skin-shade" cx="106" cy="78" r="6"/>
+                  <rect class="f-skin" x="55" y="44" width="50" height="60" rx="25"/>
+                  <g class="char-eyes"><circle class="f-ink" cx="71" cy="78" r="2.6"/><circle class="f-ink" cx="89" cy="78" r="2.6"/></g>
+                  <path class="s-ink" d="M75 91q5 3.5 10 0"/>
+                  <path class="f-hair" d="M55 70c0-17 10-28 25-28s25 11 25 28c-12 0-22-5-28-13-3 7-11 12-22 13z"/>
+                  <g class="glasses"><rect class="s-ink-2" x="63" y="72" width="16" height="12" rx="5"/><rect class="s-ink-2" x="81" y="72" width="16" height="12" rx="5"/><path class="s-ink-2" d="M79 77h2"/></g>
+                </g>
+              </svg>
+            </div>
+            <div class="member-body">
+              <!-- TODO: replace with real name -->
+              <h4 class="member-name" id="member-design-title">The Interface Crafter</h4>
+              <p class="member-role">Product &amp; UX Designer <span class="person-badge person-badge-muted">Associate</span></p>
+              <p class="member-bio">Makes complex tools feel obvious from the first click.</p>
+              <p class="member-skills"><span class="visually-hidden">Expertise: </span>UX research · UI design · Design systems</p>
+              <!-- TODO: replace # with real profile links -->
+              <ul class="member-socials" aria-label="Links"><li><a class="member-social" href="#" aria-label="LinkedIn — The Interface Crafter"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.6h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.76v5.59h-4v-4.96c0-1.18-.02-2.7-1.7-2.7-1.7 0-1.96 1.28-1.96 2.61v5.05H10z"/></svg></a></li><li><a class="member-social" href="#" aria-label="GitHub — The Interface Crafter"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a></li><li><a class="member-social" href="#" aria-label="Email — The Interface Crafter"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3.5 6h17v12h-17z M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></a></li></ul>
+            </div>
+          </li>
+          <li class="member-card member-ops reveal" aria-labelledby="member-ops-title">
+            <div class="member-figure">
+              <svg class="char" viewBox="0 0 160 160" role="img" aria-label="Character illustration: The Operator, in a beanie and hoodie with a gear badge">
+                <circle class="f-sig-soft" cx="80" cy="86" r="58"/>
+                <g class="char-body">
+                  <path class="f-skin-shade" d="M69 92h22v26c0 7-22 7-22 0z"/>
+                  <path class="f-shirt" d="M18 160c0-29 22-44 62-44s62 15 62 44v12H18z"/>
+                  <path class="f-sig-deep" d="M58 117c4 13 40 13 44 0l5 3c-3 18-51 18-54 0z"/>
+                  <path class="s-white" d="M74 124v14M86 124v14"/>
+                  <g class="prop prop-gear"><g class="gear"><circle cx="101" cy="135" r="7.5" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="3 2.89"/><circle class="f-white" cx="101" cy="135" r="5.2"/><circle class="f-sig-deep" cx="101" cy="135" r="2.2"/></g></g>
+                  <circle class="f-skin-shade" cx="54" cy="78" r="6"/>
+                  <circle class="f-skin-shade" cx="106" cy="78" r="6"/>
+                  <rect class="f-skin" x="55" y="44" width="50" height="60" rx="25"/>
+                  <g class="char-eyes"><circle class="f-ink" cx="71" cy="78" r="2.6"/><circle class="f-ink" cx="89" cy="78" r="2.6"/></g>
+                  <path class="s-ink" d="M75 91q5 3.5 10 0"/>
+                  <path class="f-hair" d="M56 66c0-3 1-5 3-6h42c2 1 3 3 3 6z"/>
+                  <path class="f-sig-deep" d="M53 62c0-17 12-27 27-27s27 10 27 27z"/>
+                  <rect class="f-sig" x="51" y="56" width="58" height="10" rx="5"/>
+                  <circle class="f-sig" cx="80" cy="34" r="5"/>
+                </g>
+              </svg>
+            </div>
+            <div class="member-body">
+              <!-- TODO: replace with real name -->
+              <h4 class="member-name" id="member-ops-title">The Operator</h4>
+              <p class="member-role">Cloud &amp; DevOps Engineer <span class="person-badge person-badge-muted">Associate</span></p>
+              <p class="member-bio">Keeps pipelines, models and apps running smoothly in production.</p>
+              <p class="member-skills"><span class="visually-hidden">Expertise: </span>Kubernetes · Terraform · CI/CD · Observability</p>
+              <!-- TODO: replace # with real profile links -->
+              <ul class="member-socials" aria-label="Links"><li><a class="member-social" href="#" aria-label="LinkedIn — The Operator"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.6h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.76v5.59h-4v-4.96c0-1.18-.02-2.7-1.7-2.7-1.7 0-1.96 1.28-1.96 2.61v5.05H10z"/></svg></a></li><li><a class="member-social" href="#" aria-label="GitHub — The Operator"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a></li><li><a class="member-social" href="#" aria-label="Email — The Operator"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3.5 6h17v12h-17z M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></a></li></ul>
+            </div>
+          </li>
+        </ul>
+
+        <h3 class="subhead reveal">International collaboration</h3>
+        <ul class="logo-wall reveal" aria-label="International collaborations">
+          <li class="logo-cell">
+            <a class="logo-mark" href="https://www.usqconsulting.com/work" target="_blank" rel="noopener">
+              <svg class="logo-brand" viewBox="0 0 51 51" aria-hidden="true"><path fill="#0e2a33" d="M48 32.334V12.5A12.5 12.5 0 0 0 35.5 0H12.5A12.5 12.5 0 0 0 0 12.5V35.5A12.5 12.5 0 0 0 12.5 48H32.334A11.6 11.6 0 0 1 31.573 39H13A4 4 0 0 1 9 35V13A4 4 0 0 1 13 9H35A4 4 0 0 1 39 13V31.573A11.6 11.6 0 0 1 48 32.334Z"/><circle fill="#ec5d4b" cx="42.6" cy="42.6" r="8.4"/></svg>
+              <span class="logo-name">Union Square Consulting</span><span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== 4. Contact ===================== -->
+    <section class="section section-dark" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <div class="reveal">
+          <p class="eyebrow eyebrow-dark"><span class="eyebrow-index">03</span> — Contact</p>
+          <h2 class="section-title contact-title" id="contact-title">Have a data problem worth solving?</h2>
+          <p class="section-lead contact-lead">Tell us where you are and where you want to be. We reply within two working days.</p>
+        </div>
+        <div class="contact-actions reveal">
+          <a class="contact-email" href="mailto:info@gmtechpartner.it">
+            info@gmtechpartner.it
+            <svg class="contact-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M8 6h10v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <p class="contact-note">Based in Europe · Working remotely worldwide</p> <!-- TODO: replace -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="wordmark wordmark-dark" href="#top" aria-label="GM Tech Partner — back to top">
+        <span class="wordmark-mark" aria-hidden="true">GM</span>
+        <span class="wordmark-text">Tech Partner</span>
+      </a>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#expertise">Expertise</a></li>
+          <li><a href="#network">Network</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <!-- TODO: replace with real profile URL -->
+          <li><a href="#" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </nav>
+      <p class="footer-legal">© <span id="year">2026</span> GM Tech Partner. <!-- TODO: replace with VAT / registration number --></p>
+    </div>
+  </footer>
+</body>
+</html>
