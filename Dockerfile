@@ -8,7 +8,7 @@ RUN rm -f /etc/nginx/conf.d/default.conf
 COPY nginx/default.conf.template /etc/nginx/templates/default.conf.template
 
 # Only the site itself goes into the image.
-COPY index.html projects.html /usr/share/nginx/html/
+COPY index.html success-stories.html products.html /usr/share/nginx/html/
 COPY css/ /usr/share/nginx/html/css/
 COPY js/  /usr/share/nginx/html/js/
 

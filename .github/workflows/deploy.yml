@@ -114,7 +114,8 @@ jobs:
             sleep 1
           done
           [ "$ok" = 1 ] || { echo "::error::site did not answer on /"; exit 1; }
-          curl -fsS -o /dev/null http://127.0.0.1:8080/projects.html
+          curl -fsS -o /dev/null http://127.0.0.1:8080/success-stories.html
+          curl -fsS -o /dev/null http://127.0.0.1:8080/products.html
           echo "Smoke test passed"
 
       - name: Container logs

@@ -20,6 +20,12 @@ server {
     gzip_min_length 512;
     gzip_types text/css application/javascript image/svg+xml application/json text/plain;
 
+    # Old URL of the Success Stories page (renamed from Projects)
+    location = /projects.html {
+        absolute_redirect off;
+        return 301 /success-stories.html;
+    }
+
     # Pages: always revalidate so content updates show immediately
     location / {
         try_files $uri $uri/ $uri.html =404;

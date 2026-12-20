@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Success Stories — GM Tech Partner</title>
+  <meta name="description" content="How GM Tech Partner delivered data platforms, AI solutions and full-stack products: the challenge and the outcome of each project.">
+  <meta name="theme-color" content="#F7F7F5">
+  <link rel="icon" href="data:,"> <!-- TODO: replace with real favicon -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== Header (shared with index.html) ===================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="index.html" aria-label="GM Tech Partner — home">
+        <span class="wordmark-mark" aria-hidden="true">GM</span>
+        <span class="wordmark-text">Tech Partner</span>
+      </a>
+
+      <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html#expertise">Expertise</a></li>
+          <li><a class="nav-link" href="index.html#network">Network</a></li>
+          <li><a class="nav-link is-active" href="success-stories.html" aria-current="page">Success Stories</a></li>
+          <li><a class="nav-link" href="products.html">Products</a></li>
+          <li><a class="nav-link" href="index.html#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="index.html#contact">Start a project</a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== Page hero ===================== -->
+    <section class="page-hero" id="top" aria-labelledby="page-title">
+      <div class="container" data-stagger>
+        <p class="eyebrow reveal"><span class="eyebrow-index">Success Stories</span> — Selected work</p>
+        <h1 class="page-title reveal" id="page-title">The top stories behind the work we ship.</h1>
+        <p class="page-lead reveal">Selected work by our founder, delivered for clients in media, banking, energy and finance before GM Tech Partner was established.</p>
+      </div>
+    </section>
+
+    <!-- ===================== Stories ===================== -->
+    <section class="section section-stories" id="stories" aria-label="Success stories">
+      <div class="container">
+        <div class="filter-bar reveal" role="group" aria-label="Filter success stories by discipline">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All <span class="filter-count" data-count="all"></span></button>
+          <button class="filter-btn" type="button" data-filter="data" aria-pressed="false">Data <span class="filter-count" data-count="data"></span></button>
+          <button class="filter-btn" type="button" data-filter="fullstack" aria-pressed="false">Full-stack <span class="filter-count" data-count="fullstack"></span></button>
+          <button class="filter-btn" type="button" data-filter="cloud" aria-pressed="false">Cloud <span class="filter-count" data-count="cloud"></span></button>
+          <button class="filter-btn" type="button" data-filter="strategy" aria-pressed="false">Strategy <span class="filter-count" data-count="strategy"></span></button>
+        </div>
+        <p class="visually-hidden" id="work-status" aria-live="polite" data-singular="story" data-plural="stories"></p>
+
+        <ul class="story-list" id="story-list">
+          <li class="work-item story-item" id="story-near-real-time-data-lake-and-data-activation" data-category="data">
+            <article class="card story reveal" aria-labelledby="story-near-real-time-data-lake-and-data-activation-title">
+              <div class="work-meta">
+                <span class="work-cat">Data</span>
+              </div>
+              <h2 class="story-title" id="story-near-real-time-data-lake-and-data-activation-title">Near real-time data lake and data activation</h2>
+              <p class="story-client">Media · Italian media group</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>As part of a global digital transformation programme, the client needed to collect app usage data in near real time, together with application datasets, in a single place.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>A single near real-time data platform supporting analytics (Looker) and data activation for marketing.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">AWS</li><li class="tag">Kinesis</li><li class="tag">Kafka</li><li class="tag">Flink</li><li class="tag">EMR</li><li class="tag">Athena</li><li class="tag">Airflow</li><li class="tag">PySpark</li><li class="tag">Apache Iceberg</li><li class="tag">Parquet</li><li class="tag">Terraform</li><li class="tag">Java</li><li class="tag">Node.js</li><li class="tag">Looker</li><li class="tag">Airship</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-multi-entity-accounting-data-migration" data-category="data">
+            <article class="card story reveal" aria-labelledby="story-multi-entity-accounting-data-migration-title">
+              <div class="work-meta">
+                <span class="work-cat">Data</span>
+              </div>
+              <h2 class="story-title" id="story-multi-entity-accounting-data-migration-title">Multi-entity accounting data migration</h2>
+              <p class="story-client">Media · UK media company</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>The group's subsidiaries each ran their own accounting software; their data had to be migrated into the newly adopted global accounting platform.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>Subsidiary data is collected on a defined schedule and synced to the global accounting platform, with automated verification and data quality checks on every load.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">Airflow</li><li class="tag">Snowflake</li><li class="tag">Python</li><li class="tag">SQL</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-serverless-data-lake-on-aws" data-category="data">
+            <article class="card story reveal" aria-labelledby="story-serverless-data-lake-on-aws-title">
+              <div class="work-meta">
+                <span class="work-cat">Data</span>
+              </div>
+              <h2 class="story-title" id="story-serverless-data-lake-on-aws-title">Serverless data lake on AWS</h2>
+              <p class="story-client">Energy &amp; utilities · Italian multi-utility (energy and gas)</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>Customer data had to be collected and processed in a company-wide data lake, without managing servers.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>An operational, scalable data lake with low running overhead, fully defined as code.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">AWS</li><li class="tag">Athena</li><li class="tag">Lambda</li><li class="tag">Step Functions</li><li class="tag">AWS Batch</li><li class="tag">CloudFormation</li><li class="tag">Serverless Framework</li><li class="tag">Python</li><li class="tag">pandas</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-trusted-data-layer" data-category="data">
+            <article class="card story reveal" aria-labelledby="story-trusted-data-layer-title">
+              <div class="work-meta">
+                <span class="work-cat">Data</span>
+              </div>
+              <h2 class="story-title" id="story-trusted-data-layer-title">Trusted data layer</h2>
+              <p class="story-client">Financial services · UK fintech (online mortgages)</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>Data came from many internal and external sources, with no reliable, shared layer to base analysis and decisions on.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>A single verified and traceable data layer, the foundation for reporting and analytics.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">PostgreSQL</li><li class="tag">Redshift</li><li class="tag">Redshift Spectrum</li><li class="tag">Athena</li><li class="tag">Python</li><li class="tag">dbt</li><li class="tag">Segment</li><li class="tag">Stitch</li><li class="tag">Looker</li><li class="tag">Node.js</li><li class="tag">React</li><li class="tag">Java</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-real-time-transaction-fraud-detection" data-category="data">
+            <article class="card story reveal" aria-labelledby="story-real-time-transaction-fraud-detection-title">
+              <div class="work-meta">
+                <span class="work-cat">Data</span>
+              </div>
+              <h2 class="story-title" id="story-real-time-transaction-fraud-detection-title">Real-time transaction fraud detection</h2>
+              <p class="story-client">Banking · UK digital bank</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>The bank needed to assess fraud risk on transactions in real time and run fraud operations inside its microservices platform.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>Real-time fraud assessment built into the transaction flow, with centralised reporting.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">Java</li><li class="tag">Microservices</li><li class="tag">PostgreSQL</li><li class="tag">SQL</li><li class="tag">AWS</li><li class="tag">Python</li><li class="tag">Spark</li><li class="tag">Looker</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-real-time-and-batch-data-lake-for-market-data" data-category="data">
+            <article class="card story reveal" aria-labelledby="story-real-time-and-batch-data-lake-for-market-data-title">
+              <div class="work-meta">
+                <span class="work-cat">Data</span>
+              </div>
+              <h2 class="story-title" id="story-real-time-and-batch-data-lake-for-market-data-title">Real-time and batch data lake for market data</h2>
+              <p class="story-client">Financial information · Global commodity data and benchmark provider</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>The client needed an AWS data lake able to handle both real-time streams and batch loads.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>A single platform for real-time and batch data, exposed through REST APIs.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">AWS</li><li class="tag">Lambda</li><li class="tag">API Gateway</li><li class="tag">Kafka</li><li class="tag">NiFi</li><li class="tag">HDF</li><li class="tag">HDP</li><li class="tag">Redshift</li><li class="tag">Elasticsearch</li><li class="tag">REST API</li><li class="tag">CI/CD</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-microservices-migration-to-azure" data-category="cloud">
+            <article class="card story reveal" aria-labelledby="story-microservices-migration-to-azure-title">
+              <div class="work-meta">
+                <span class="work-cat">Cloud</span>
+              </div>
+              <h2 class="story-title" id="story-microservices-migration-to-azure-title">Microservices migration to Azure</h2>
+              <p class="story-client">Banking · International investment bank</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>The bank wanted to move an on-premises microservices architecture to a Microsoft Azure cloud platform.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>A defined migration strategy and a reference architecture validated on Azure.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">Azure</li><li class="tag">Kubernetes</li><li class="tag">Kafka</li><li class="tag">Kafka Streams</li><li class="tag">Cosmos DB</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-paas-insurance-platform-on-azure" data-category="fullstack">
+            <article class="card story reveal" aria-labelledby="story-paas-insurance-platform-on-azure-title">
+              <div class="work-meta">
+                <span class="work-cat">Full-stack</span>
+              </div>
+              <h2 class="story-title" id="story-paas-insurance-platform-on-azure-title">PaaS insurance platform on Azure</h2>
+              <p class="story-client">Insurance · Specialist insurer (UK)</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>The insurer was building a new cloud insurance platform and needed to integrate document management into it.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>A PaaS insurance platform on Azure with integrated document management.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">Java</li><li class="tag">Spring</li><li class="tag">MongoDB</li><li class="tag">SQL Server</li><li class="tag">REST</li><li class="tag">Azure</li><li class="tag">Agile</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-data-warehouse-for-mortgage-remediation" data-category="data">
+            <article class="card story reveal" aria-labelledby="story-data-warehouse-for-mortgage-remediation-title">
+              <div class="work-meta">
+                <span class="work-cat">Data</span>
+              </div>
+              <h2 class="story-title" id="story-data-warehouse-for-mortgage-remediation-title">Data warehouse for mortgage remediation</h2>
+              <p class="story-client">Banking · Retail bank (Ireland/UK)</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>A mortgage remediation programme required a reliable data management strategy.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>A single, auditable data foundation for the remediation programme.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">Teradata</li><li class="tag">SQL</li><li class="tag">Cloudera Hadoop</li><li class="tag">Hive</li><li class="tag">Hue</li><li class="tag">Sqoop</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-current-account-remediation" data-category="data">
+            <article class="card story reveal" aria-labelledby="story-current-account-remediation-title">
+              <div class="work-meta">
+                <span class="work-cat">Data</span>
+              </div>
+              <h2 class="story-title" id="story-current-account-remediation-title">Current account remediation</h2>
+              <p class="story-client">Banking · Major UK retail bank</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>The bank had to identify the customers in scope of a current account remediation programme and calculate the amounts owed.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>Customer scope and amounts calculated traceably, with management reporting.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">Teradata</li><li class="tag">SQL</li><li class="tag">ETL</li><li class="tag">MI reporting</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-lambda-architecture-and-hadoop-cluster" data-category="data">
+            <article class="card story reveal" aria-labelledby="story-lambda-architecture-and-hadoop-cluster-title">
+              <div class="work-meta">
+                <span class="work-cat">Data</span>
+              </div>
+              <h2 class="story-title" id="story-lambda-architecture-and-hadoop-cluster-title">Lambda architecture and Hadoop cluster</h2>
+              <p class="story-client">IT services · International IT consultancy (internal project)</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>The company needed an internal big data platform for both real-time and batch processing.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>A real-time / batch platform and a shared Hadoop cluster available to delivery projects.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">Hadoop</li><li class="tag">HDFS</li><li class="tag">Hive</li><li class="tag">Pig</li><li class="tag">NiFi</li><li class="tag">Storm</li><li class="tag">Kafka</li><li class="tag">Ranger</li><li class="tag">REST</li><li class="tag">Hibernate</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-basel-iii-regulatory-reporting" data-category="data">
+            <article class="card story reveal" aria-labelledby="story-basel-iii-regulatory-reporting-title">
+              <div class="work-meta">
+                <span class="work-cat">Data</span>
+              </div>
+              <h2 class="story-title" id="story-basel-iii-regulatory-reporting-title">Basel III regulatory reporting</h2>
+              <p class="story-client">Banking · European banking group (Luxembourg)</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>The group had to produce Basel III regulatory reports (FINREP, COREP, LIQREP) for several entities across Europe, with accurate, reconciled data.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>A reporting platform used by 13 entities across Europe, with built-in quality and reconciliation checks.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">VB.NET</li><li class="tag">ETL</li><li class="tag">Business Intelligence</li><li class="tag">SQL</li><li class="tag">Oracle</li><li class="tag">PL/SQL</li><li class="tag">Java</li><li class="tag">REST</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-economic-analysis-platform" data-category="data">
+            <article class="card story reveal" aria-labelledby="story-economic-analysis-platform-title">
+              <div class="work-meta">
+                <span class="work-cat">Data</span>
+              </div>
+              <h2 class="story-title" id="story-economic-analysis-platform-title">Economic analysis platform</h2>
+              <p class="story-client">Public finance · International financial institution (economics department)</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>The economics department needed a dedicated platform for data analysis and economic reporting.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>A platform in production for economic analysis and reporting.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">VB.NET</li><li class="tag">ETL</li><li class="tag">SQL</li><li class="tag">XML</li><li class="tag">UML</li><li class="tag">PMO</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-shared-service-centre-architecture" data-category="strategy">
+            <article class="card story reveal" aria-labelledby="story-shared-service-centre-architecture-title">
+              <div class="work-meta">
+                <span class="work-cat">Strategy</span>
+              </div>
+              <h2 class="story-title" id="story-shared-service-centre-architecture-title">Shared service centre architecture</h2>
+              <p class="story-client">Banking · European custodian bank (securities services)</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>The bank was moving accounting and control processes to an offshore shared service centre and had to define the architecture and the links with its Italian site.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>Architecture scenarios and a process map supporting the outsourcing decision.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">Process analysis</li><li class="tag">IT architecture</li><li class="tag">Gap analysis</li><li class="tag">PMO</li></ul>
+            </article>
+          </li>
+
+          <li class="work-item story-item" id="story-back-office-and-middle-office-software" data-category="fullstack">
+            <article class="card story reveal" aria-labelledby="story-back-office-and-middle-office-software-title">
+              <div class="work-meta">
+                <span class="work-cat">Full-stack</span>
+              </div>
+              <h2 class="story-title" id="story-back-office-and-middle-office-software-title">Back Office and Middle Office software</h2>
+              <p class="story-client">Asset management · Asset management company (Luxembourg)</p>
+              <div class="story-body">
+                <div class="story-block">
+                  <h3 class="story-label">Challenge</h3>
+                  <p>Back Office and Middle Office operations needed dedicated software and integration with the SWIFT standard.</p>
+                </div>
+                <div class="story-block">
+                  <h3 class="story-label">Outcome</h3>
+                  <p>In-house software supporting daily operations, integrated with the SWIFT network.</p>
+                </div>
+              </div>
+              <ul class="tag-list" aria-label="Technologies"><li class="tag">Java EE</li><li class="tag">PostgreSQL</li><li class="tag">PL/pgSQL</li><li class="tag">SQL</li><li class="tag">Web services</li><li class="tag">ETL</li><li class="tag">Data warehouse</li><li class="tag">SWIFT</li></ul>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== Closing CTA ===================== -->
+    <section class="section section-dark" id="contact" aria-labelledby="cta-title">
+      <div class="container contact-inner">
+        <div class="reveal">
+          <p class="eyebrow eyebrow-dark"><span class="eyebrow-index">Next</span> — Your project</p>
+          <h2 class="section-title contact-title" id="cta-title">Have a similar challenge?</h2>
+          <p class="section-lead contact-lead">Tell us where you are and where you want to be. We reply within two working days.</p>
+        </div>
+        <div class="contact-actions reveal">
+          <a class="btn btn-light" href="index.html#contact">Start a conversation
+            <svg class="btn-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="wordmark wordmark-dark" href="#top" aria-label="GM Tech Partner — back to top">
+        <span class="wordmark-mark" aria-hidden="true">GM</span>
+        <span class="wordmark-text">Tech Partner</span>
+      </a>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="index.html#expertise">Expertise</a></li>
+          <li><a href="index.html#network">Network</a></li>
+          <li><a href="success-stories.html" aria-current="page">Success Stories</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <!-- TODO: replace with real profile URL -->
+          <li><a href="#" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </nav>
+      <p class="footer-legal">© <span id="year">2026</span> GM Tech Partner. <!-- TODO: replace with VAT / registration number --></p>
+    </div>
+  </footer>
+</body>
+</html>

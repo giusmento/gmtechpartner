@@ -68,8 +68,9 @@
   }
 
   /* ---------- Active nav link for the section in view ----------
-     Only in-page anchors take part; on projects.html the nav points to
-     index.html#… and "Work" keeps its static aria-current="page". */
+     Only in-page anchors take part; on success-stories.html and products.html
+     the nav points to index.html#… and the page's own item keeps its static
+     aria-current="page". */
   var navLinks = document.querySelectorAll('.nav-link[href^="#"]');
   if (navLinks.length && 'IntersectionObserver' in window) {
     var sectionObserver = new IntersectionObserver(function (entries) {

@@ -9,7 +9,7 @@
 #   GHCR_USER / GHCR_TOKEN   pull credentials (the job's GITHUB_TOKEN), used with a private auth file
 #
 # Flow: preflight -> pull + arch check -> down (this project only) -> up -> health check on / and
-# /projects.html -> prune this repository's old images. If the health check fails, it restores the
+# /success-stories.html, /products.html -> prune this repository's old images. If the health check fails, it restores the
 # previous .env (previous tag) and starts that again, then exits 1 so the run still fails.
 #
 # The VPS is shared with other projects: this script never runs a global prune, `podman logout`,
@@ -108,7 +108,7 @@ healthy() { # expected image ref, host port
   # Make sure the port answers from OUR container with the expected image, not from something else.
   [ "$(podman inspect -f '{{.ImageName}}' "$CONTAINER")" = "$want" ] \
     || { echo "::error::${CONTAINER} runs $(podman inspect -f '{{.ImageName}}' "$CONTAINER"), expected ${want}"; return 1; }
-  for path in / /projects.html; do
+  for path in / /success-stories.html /products.html; do
     ok=0
     for i in $(seq 1 30); do
       if curl -fsS --max-time 5 -o /dev/null "http://127.0.0.1:${port}${path}"; then ok=1; break; fi
